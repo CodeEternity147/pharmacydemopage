@@ -218,12 +218,13 @@ const hindiTranslations = {
   "Available": "उपलब्ध",
   "Limited stock": "सीमित स्टॉक",
   "Unavailable": "अनुपलब्ध",
+  "Demo rate": "डेमो दर",
   "OTC example": "OTC उदाहरण",
   "Sample listing": "नमूना सूची",
   "Demo only": "केवल डेमो",
   "No matching products": "कोई मिलता-जुलता उत्पाद नहीं",
   "Try a different search or browse another category.": "दूसरी खोज करें या कोई और श्रेणी चुनें।",
-  "Stock shown is illustrative demo data, not a live inventory. Product names and availability are examples only—please contact the pharmacy to confirm stock. Prescription medicines are dispensed only in accordance with applicable requirements. No online sales or ordering is available on this website.": "दिखाया गया स्टॉक केवल डेमो है, लाइव इन्वेंटरी नहीं। उत्पादों के नाम और उपलब्धता उदाहरण हैं—स्टॉक की पुष्टि के लिए फ़ार्मेसी से संपर्क करें। प्रिस्क्रिप्शन वाली दवाएँ लागू नियमों के अनुसार ही दी जाती हैं। इस वेबसाइट पर ऑनलाइन बिक्री या ऑर्डर की सुविधा नहीं है।",
+  "Demo prices are illustrative only—not current pharmacy prices or MRP. Confirm current price and stock with the pharmacy. Product names and availability are sample data, not live inventory. Prescription medicines are dispensed only in accordance with applicable requirements. No online sales or ordering is available on this website.": "डेमो कीमतें केवल उदाहरण हैं—ये फ़ार्मेसी की मौजूदा कीमतें या MRP नहीं हैं। मौजूदा कीमत और स्टॉक की पुष्टि फ़ार्मेसी से करें। उत्पादों के नाम और उपलब्धता डेमो डेटा हैं, लाइव इन्वेंटरी नहीं। प्रिस्क्रिप्शन वाली दवाएँ लागू नियमों के अनुसार ही दी जाती हैं। इस वेबसाइट पर ऑनलाइन बिक्री या ऑर्डर की सुविधा नहीं है।",
   "WE’RE JUST AROUND THE CORNER": "हम आपके पास ही हैं",
   "Pop in.": "आइए।",
   "We’re here.": "हम यहीं हैं।",
@@ -265,7 +266,7 @@ const hindiTranslations = {
   "Privacy policy (demo).": "गोपनीयता नीति (डेमो)।",
   "This sample site has no forms, accounts or online ordering. Embedded map services may process requests under their own privacy terms. Add a pharmacy-specific policy before publishing.": "इस डेमो वेबसाइट पर कोई फ़ॉर्म, अकाउंट या ऑनलाइन ऑर्डर सुविधा नहीं है। एम्बेडेड मैप सेवाएँ अपनी गोपनीयता शर्तों के अनुसार अनुरोध संसाधित कर सकती हैं। प्रकाशित करने से पहले फ़ार्मेसी की अपनी नीति जोड़ें।",
   "Terms & conditions (demo).": "नियम और शर्तें (डेमो)।",
-  "Product listings and stock indicators are illustrative only; confirm availability directly with the pharmacy. This site does not provide medical advice or online sales. Add pharmacy-specific terms before publishing.": "उत्पाद सूची और स्टॉक संकेत केवल उदाहरण हैं; उपलब्धता की पुष्टि सीधे फ़ार्मेसी से करें। यह साइट चिकित्सीय सलाह या ऑनलाइन बिक्री प्रदान नहीं करती। प्रकाशित करने से पहले फ़ार्मेसी की अपनी शर्तें जोड़ें।",
+  "Product listings, prices and stock indicators are illustrative only; confirm current price and availability directly with the pharmacy. This site does not provide medical advice or online sales. Add pharmacy-specific terms before publishing.": "उत्पाद सूची, कीमतें और स्टॉक संकेत केवल उदाहरण हैं; मौजूदा कीमत और उपलब्धता की पुष्टि सीधे फ़ार्मेसी से करें। यह साइट चिकित्सीय सलाह या ऑनलाइन बिक्री प्रदान नहीं करती। प्रकाशित करने से पहले फ़ार्मेसी की अपनी शर्तें जोड़ें।",
 };
 
 const translatedTextNodes = [];
