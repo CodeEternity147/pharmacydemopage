@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#123d32" />
+    <meta
+      name="description"
+      content="Meet your neighbourhood pharmacy. View store information, pharmacist details and indicative stock availability. Call to confirm availability."
+    />
+    <title>Evergreen Pharmacy | Your neighbourhood pharmacy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="demo-strip">
+      <span class="demo-dot" aria-hidden="true"></span>
+      DEMO WEBSITE · All business and stock information shown is illustrative
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="Evergreen Pharmacy home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 42 42" fill="none">
+              <rect x="1" y="1" width="40" height="40" rx="13" fill="currentColor" />
+              <path d="M21 10v22M10 21h22" stroke="white" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>evergreen</strong>
+            <small>PHARMACY &amp; WELLNESS</small>
+          </span>
+        </a>
+
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to Hindi" aria-pressed="false">हिंदी</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#about">Our pharmacy</a>
+          <a href="#pharmacist">Pharmacist</a>
+          <a href="#stock">Medicine stock</a>
+          <a href="#contact">Visit us</a>
+          <a class="nav-cta" href="tel:+910000000000">Call the pharmacy <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEIGHBOURHOOD PHARMACY</div>
+            <h1>Care that’s<br />closer to <em>home.</em></h1>
+            <p class="hero-intro">
+              A friendly local pharmacy for everyday health essentials, thoughtful guidance and care you can count on.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#contact">Visit our store <span aria-hidden="true">↗</span></a>
+              <a class="text-link hero-call" href="tel:+910000000000">
+                <span class="phone-icon" aria-hidden="true">☎</span>
+                <span><small>Call us</small><strong>+91 00000 00000</strong></span>
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span class="open-indicator"><i></i> Open today · 9:00 AM – 9:00 PM</span>
+              <span class="meta-divider"></span>
+              <span>Gomti Nagar, Lucknow</span>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-label="Illustration of a welcoming pharmacy counter">
+            <div class="art-sun"></div>
+            <div class="art-window">
+              <div class="window-cross">+</div>
+              <div class="window-shelf shelf-one"><i></i><i></i><i></i><i></i></div>
+              <div class="window-shelf shelf-two"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="art-counter"></div>
+            <div class="art-plant"><span></span><span></span><span></span><i></i></div>
+            <div class="art-card">
+              <span class="card-icon" aria-hidden="true">✚</span>
+              <span><strong>Here for your health</strong><small>Friendly care, every day</small></span>
+            </div>
+            <div class="art-bottle bottle-one"><i></i></div>
+            <div class="art-bottle bottle-two"><i></i></div>
+            <div class="art-packet"></div>
+            <div class="art-pill pill-one"></div>
+            <div class="art-pill pill-two"></div>
+            <span class="art-label label-one">CARE</span>
+            <span class="art-label label-two">WELLNESS</span>
+          </div>
+        </div>
+        <div class="container hero-bottom">
+          <span>GOOD HEALTH, GOOD NEIGHBOURS</span>
+          <span class="hero-bottom-line"></span>
+          <span>YOUR LOCAL PHARMACY IN LUCKNOW</span>
+        </div>
+      </section>
+
+      <section class="trust-row" aria-label="Pharmacy highlights">
+        <div class="container trust-grid">
+          <div class="trust-item"><span class="trust-icon">✚</span><span><strong>Personal, local care</strong><small>A familiar face when you need one</small></span></div>
+          <div class="trust-item"><span class="trust-icon trust-icon-round">✓</span><span><strong>Registered pharmacist</strong><small>Professional guidance in store</small></span></div>
+          <div class="trust-item"><span class="trust-icon trust-icon-clock">◷</span><span><strong>Here every day</strong><small>Convenient neighbourhood hours</small></span></div>
+          <div class="trust-item"><span class="trust-icon trust-icon-pin">⌖</span><span><strong>Easy to find</strong><small>Gomti Nagar, Lucknow</small></span></div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container about-grid">
+          <div class="section-intro">
+            <div class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> A LITTLE ABOUT US</div>
+            <h2>Good health starts<br />with <em>good people.</em></h2>
+            <p>
+              At Evergreen Pharmacy, we believe looking after your health should feel simple and personal. Our neighbourhood team is here to help you find everyday essentials and point you towards trusted advice.
+            </p>
+            <p class="subtle-copy">Drop in, say hello, and let us help you feel your best.</p>
+            <a class="underlined-link" href="#contact">Come say hello <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="about-visual">
+            <div class="about-photo">
+              <div class="photo-wall-sign"><span class="mini-cross">+</span><span>EVERGREEN<br /><small>PHARMACY</small></span></div>
+              <div class="shelf shelf-back"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="shelf shelf-front"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="counter-front"></div>
+              <div class="photo-plant"><span></span><span></span><i></i></div>
+            </div>
+            <div class="experience-note"><strong>Right here<br />for your health.</strong><span>Neighbourhood care,<br />with a personal touch.</span></div>
+            <div class="about-caption"><span class="caption-dot"></span> YOUR LOCAL HEALTH &amp; WELLNESS STOP</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pharmacist-section" id="pharmacist">
+        <div class="container pharmacist-grid">
+          <figure class="pharmacist-portrait">
+            <img src="assets/riya-demo-portrait.svg" alt="Illustrative demo portrait; not a photograph of the named pharmacist" />
+            <figcaption class="portrait-demo-label"><strong>DEMO PORTRAIT</strong><span>Illustration · not Riya’s actual photo</span></figcaption>
+          </figure>
+          <div class="pharmacist-copy">
+            <div class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> HERE TO HELP</div>
+            <h2>Meet your<br /><em>pharmacist.</em></h2>
+            <p class="pharmacist-lead">A familiar face, a listening ear, and professional guidance whenever you need it.</p>
+            <div class="profile-card">
+              <div class="profile-heading"><span class="profile-avatar">RK</span><span><small>REGISTERED PHARMACIST</small><strong>Riya Kapoor <b class="demo-inline">DEMO</b></strong></span></div>
+              <div class="profile-details">
+                <div><small>QUALIFICATION</small><strong>B. Pharm <em>· Demo profile</em></strong></div>
+                <div><small>REGISTRATION</small><strong>Placeholder — to be provided</strong></div>
+                <div><small>COUNCIL</small><strong>To be provided by the pharmacy</strong></div>
+                <div><small>IN STORE</small><strong>Mon – Sat · 9:00 AM – 6:00 PM</strong></div>
+              </div>
+              <p class="profile-disclaimer">Illustrative profile only. Pharmacist identity, qualification and registration details must be verified and supplied by the pharmacy owner before publication.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="licence-section" aria-labelledby="licence-title">
+        <div class="container licence-wrap">
+          <div class="licence-intro">
+            <span class="licence-icon" aria-hidden="true">⌑</span>
+            <div><div class="eyebrow licence-eyebrow">TRANSPARENCY MATTERS</div><h2 id="licence-title">Drug licence information</h2></div>
+          </div>
+          <div class="licence-fields">
+            <div><small>LICENCE NUMBER</small><strong>To be provided by the pharmacy</strong></div>
+            <div><small>LICENCE TYPE</small><strong>Retail · confirm before publishing</strong></div>
+            <div><small>ISSUING AUTHORITY</small><strong>To be confirmed by owner</strong></div>
+            <div><small>VALIDITY / DOCUMENT</small><strong>Details and document pending</strong></div>
+          </div>
+          <p class="licence-note"><span>ⓘ</span> Demo content only. No licence number, certificate, government approval or regulatory status is represented here.</p>
+        </div>
+      </section>
+
+      <section class="section stock-section" id="stock">
+        <div class="container">
+          <div class="stock-heading">
+            <div>
+              <div class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> HERE’S WHAT YOU’LL FIND</div>
+              <h2>Everyday essentials,<br /><em>close at hand.</em></h2>
+            </div>
+            <p>Browse a sample of the products we carry. Give us a call to check current availability before visiting.</p>
+          </div>
+          <div class="stock-toolbar">
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+              <input id="medicine-search" type="search" placeholder="Search medicines or products..." autocomplete="off" aria-label="Search medicines or products" />
+              <kbd>/</kbd>
+            </label>
+            <div class="filter-label">BROWSE BY</div>
+            <div class="category-list" role="group" aria-label="Filter by product category">
+              <button class="category-chip active" type="button" data-category="all" aria-pressed="true">All products</button>
+              <button class="category-chip" type="button" data-category="tablets" aria-pressed="false">Tablets &amp; capsules</button>
+              <button class="category-chip" type="button" data-category="syrups" aria-pressed="false">Syrups</button>
+              <button class="category-chip" type="button" data-category="injections" aria-pressed="false">Injections</button>
+              <button class="category-chip" type="button" data-category="first-aid" aria-pressed="false">First aid</button>
+              <button class="category-chip" type="button" data-category="healthcare" aria-pressed="false">Healthcare</button>
+              <button class="category-chip" type="button" data-category="supplies" aria-pressed="false">Medical supplies</button>
+              <button class="category-chip" type="button" data-category="other" aria-pressed="false">Other products</button>
+            </div>
+          </div>
+          <div class="stock-meta"><span id="results-count">Showing 14 sample products</span><span><i class="availability-dot"></i> Indicative availability · DEMO DATA</span></div>
+          <div class="product-grid" id="product-grid" aria-live="polite">
+            <article class="product-card" data-category="tablets" data-search="paracetamol tablet fever relief demo healthcare">
+              <div class="product-art art-tablet"><span class="product-symbol">✚</span><span class="product-type">TABLETS</span></div>
+              <div class="product-info"><div class="product-brand">EVERYDAY CARE <span>DEMO</span></div><h3>Paracetamol Tablets</h3><p>Paracetamol · 500 mg · Strip of 10</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">OTC example</span></div></div>
+            </article>
+            <article class="product-card" data-category="syrups" data-search="cough syrup honey herbal liquid demo wellness">
+              <div class="product-art art-syrup"><span class="product-symbol">◒</span><span class="product-type">SYRUP</span></div>
+              <div class="product-info"><div class="product-brand">NATURE'S WAY <span>DEMO</span></div><h3>Soothing Cough Syrup</h3><p>Herbal blend · 100 ml bottle</p><div class="product-bottom"><span class="stock-status status-limited"><i></i> Limited stock</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="first-aid" data-search="adhesive bandages first aid wound care strips demo">
+              <div class="product-art art-firstaid"><span class="product-symbol">＋</span><span class="product-type">FIRST AID</span></div>
+              <div class="product-info"><div class="product-brand">CARE BASICS <span>DEMO</span></div><h3>Adhesive Bandages</h3><p>Flexible fabric · Pack of 10</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="healthcare" data-search="digital thermometer healthcare temperature monitor demo">
+              <div class="product-art art-health"><span class="product-symbol">⌁</span><span class="product-type">HEALTHCARE</span></div>
+              <div class="product-info"><div class="product-brand">WELLNESS HOME <span>DEMO</span></div><h3>Digital Thermometer</h3><p>Digital · 1 unit · Reusable</p><div class="product-bottom"><span class="stock-status status-unavailable"><i></i> Unavailable</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="tablets" data-search="vitamin c chewable tablets supplement 500mg demo">
+              <div class="product-art art-vitamin"><span class="product-symbol">C</span><span class="product-type">TABLETS</span></div>
+              <div class="product-info"><div class="product-brand">DAILY WELL <span>DEMO</span></div><h3>Vitamin C Chewables</h3><p>Vitamin C · 500 mg · Bottle of 30</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="supplies" data-search="cotton roll surgical medical supplies dressing 100g demo">
+              <div class="product-art art-supplies"><span class="product-symbol">◉</span><span class="product-type">SUPPLIES</span></div>
+              <div class="product-info"><div class="product-brand">CARE BASICS <span>DEMO</span></div><h3>Absorbent Cotton Roll</h3><p>Medical cotton · 100 g pack</p><div class="product-bottom"><span class="stock-status status-limited"><i></i> Limited stock</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="healthcare" data-search="hand sanitiser hygiene healthcare gel 100ml demo">
+              <div class="product-art art-sanitiser"><span class="product-symbol">✳</span><span class="product-type">HEALTHCARE</span></div>
+              <div class="product-info"><div class="product-brand">CLEAN &amp; KIND <span>DEMO</span></div><h3>Hand Sanitiser Gel</h3><p>Hand gel · 100 ml bottle</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="syrups" data-search="antacid suspension syrup digestive liquid 170ml demo">
+              <div class="product-art art-antacid"><span class="product-symbol">◡</span><span class="product-type">SYRUP</span></div>
+              <div class="product-info"><div class="product-brand">EASY DAY <span>DEMO</span></div><h3>Antacid Suspension</h3><p>Digestive suspension · 170 ml</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">OTC example</span></div></div>
+            </article>
+            <article class="product-card" data-category="injections" data-search="sodium chloride saline injection 0.9% 500ml demo">
+              <div class="product-art art-injection"><span class="product-symbol">⌁</span><span class="product-type">INJECTIONS</span></div>
+              <div class="product-info"><div class="product-brand">CLINICARE <span>DEMO</span></div><h3>Normal Saline</h3><p>Sodium chloride · 0.9% · 500 ml</p><div class="product-bottom"><span class="stock-status status-unavailable"><i></i> Unavailable</span><span class="product-tag">Demo only</span></div></div>
+            </article>
+            <article class="product-card" data-category="other" data-search="oral rehydration salts ors electrolyte sachet demo">
+              <div class="product-art art-other"><span class="product-symbol">≈</span><span class="product-type">OTHER PRODUCTS</span></div>
+              <div class="product-info"><div class="product-brand">EVERYDAY CARE <span>DEMO</span></div><h3>ORS Sachets</h3><p>Oral rehydration salts · 1 sachet</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="tablets" data-search="vitamin b complex tablets supplement strip 15 demo">
+              <div class="product-art art-vitamin"><span class="product-symbol">B</span><span class="product-type">TABLETS</span></div>
+              <div class="product-info"><div class="product-brand">DAILY WELL <span>DEMO</span></div><h3>Vitamin B-Complex</h3><p>Vitamin supplement · Strip of 15</p><div class="product-bottom"><span class="stock-status status-limited"><i></i> Limited stock</span><span class="product-tag">Demo only</span></div></div>
+            </article>
+            <article class="product-card" data-category="first-aid" data-search="antiseptic liquid solution first aid 100ml demo">
+              <div class="product-art art-firstaid"><span class="product-symbol">＋</span><span class="product-type">FIRST AID</span></div>
+              <div class="product-info"><div class="product-brand">CARE BASICS <span>DEMO</span></div><h3>Antiseptic Liquid</h3><p>Topical solution · 100 ml bottle</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="product-card" data-category="healthcare" data-search="hot water bottle reusable healthcare comfort demo">
+              <div class="product-art art-health"><span class="product-symbol">♨</span><span class="product-type">HEALTHCARE</span></div>
+              <div class="product-info"><div class="product-brand">WELLNESS HOME <span>DEMO</span></div><h3>Hot Water Bottle</h3><p>Reusable · 1 unit</p><div class="product-bottom"><span class="stock-status status-available"><i></i> Available</span><span class="product-tag">Demo only</span></div></div>
+            </article>
+            <article class="product-card" data-category="supplies" data-search="disposable face masks surgical medical supplies pack 3 demo">
+              <div class="product-art art-supplies"><span class="product-symbol">◌</span><span class="product-type">SUPPLIES</span></div>
+              <div class="product-info"><div class="product-brand">CARE BASICS <span>DEMO</span></div><h3>Disposable Face Masks</h3><p>3-ply · Pack of 3</p><div class="product-bottom"><span class="stock-status status-unavailable"><i></i> Unavailable</span><span class="product-tag">Sample listing</span></div></div>
+            </article>
+            <article class="empty-state" id="empty-state" hidden>
+              <span>⌕</span><strong>No matching products</strong><p>Try a different search or browse another category.</p>
+            </article>
+          </div>
+          <p class="stock-disclaimer"><span aria-hidden="true">ⓘ</span> Stock shown is illustrative demo data, not a live inventory. Product names and availability are examples only—please contact the pharmacy to confirm stock. Prescription medicines are dispensed only in accordance with applicable requirements. No online sales or ordering is available on this website.</p>
+        </div>
+      </section>
+
+      <section class="visit-section" id="contact">
+        <div class="container visit-grid">
+          <div class="visit-copy">
+            <div class="eyebrow visit-eyebrow"><span class="eyebrow-line"></span> WE’RE JUST AROUND THE CORNER</div>
+            <h2>Pop in.<br /><em>We’re here.</em></h2>
+            <p>Have a question about an item or want to check what’s in stock? Call us before you visit—we’ll be happy to help.</p>
+            <div class="visit-details">
+              <div class="visit-detail"><span class="detail-icon">⌖</span><span><small>FIND OUR STORE</small><strong>12, Sample Market, Gomti Nagar<br />Lucknow, Uttar Pradesh 226010 <b class="demo-inline">DEMO ADDRESS</b></strong></span></div>
+              <div class="visit-detail"><span class="detail-icon">☎</span><span><small>GIVE US A CALL</small><a href="tel:+910000000000"><strong>+91 00000 00000</strong></a></span></div>
+              <div class="visit-detail"><span class="detail-icon">✉</span><span><small>EMAIL US</small><a href="mailto:hello@example.com"><strong>hello@example.com</strong></a></span></div>
+              <div class="visit-detail"><span class="detail-icon">◷</span><span><small>STORE HOURS</small><strong>Every day · 9:00 AM – 9:00 PM</strong></span></div>
+            </div>
+            <div class="visit-buttons">
+              <a class="button button-mint" href="https://wa.me/910000000000" target="_blank" rel="noopener noreferrer"><span class="whatsapp-icon">◉</span> WhatsApp us</a>
+              <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Sample+Market%2C+Gomti+Nagar%2C+Lucknow" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a>
+            </div>
+            <small class="contact-demo-note">Demo contact details — replace before publishing</small>
+          </div>
+          <div class="map-card">
+            <iframe
+              title="Map showing the demo location in Gomti Nagar, Lucknow"
+              src="https://maps.google.com/maps?q=Gomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="map-label"><span class="map-pin">⌖</span><span><strong>Evergreen Pharmacy</strong><small>Gomti Nagar, Lucknow · Demo location</small></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="business-strip">
+        <div class="container business-grid">
+          <div><small>OWNER / PROPRIETOR</small><strong>Details to be provided <span class="demo-inline">DEMO</span></strong></div>
+          <div><small>EMAIL</small><strong>hello@example.com <span class="demo-inline">DEMO</span></strong></div>
+          <div><small>YEARS SERVING THE COMMUNITY</small><strong>To be provided by the owner</strong></div>
+          <div><small>STORE NAME</small><strong>Evergreen Pharmacy <span class="demo-inline">DEMO</span></strong></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand-col">
+          <a class="brand brand-footer" href="#home">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><rect x="1" y="1" width="40" height="40" rx="13" fill="currentColor" /><path d="M21 10v22M10 21h22" stroke="white" stroke-width="4" stroke-linecap="round" /></svg></span>
+            <span class="brand-copy"><strong>evergreen</strong><small>PHARMACY &amp; WELLNESS</small></span>
+          </a>
+          <p>Your neighbourhood pharmacy. Here for your health, every day.</p>
+          <span class="footer-demo-tag">DEMO WEBSITE · SAMPLE DETAILS</span>
+        </div>
+        <div class="footer-col"><h3>Find us</h3><p>12, Sample Market, Gomti Nagar<br />Lucknow, Uttar Pradesh 226010</p><a href="tel:+910000000000">+91 00000 00000</a><a href="mailto:hello@example.com">hello@example.com</a></div>
+        <div class="footer-col"><h3>Store information</h3><p>Drug licence: details to be provided</p><p>Registered pharmacist: details to be verified</p><p>Open daily · 9:00 AM – 9:00 PM</p></div>
+        <div class="footer-col"><h3>Good to know</h3><a href="#privacy">Privacy policy</a><a href="#terms">Terms &amp; conditions</a><a href="#stock">Stock information</a></div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="copyright-year">2026</span> Evergreen Pharmacy. All rights reserved. <b>Demonstration only.</b></span>
+        <span>Designed with care in Lucknow, India <span class="footer-heart">♥</span></span>
+      </div>
+      <div class="container footer-legal">
+        <p id="privacy"><strong>Privacy policy (demo).</strong> This sample site has no forms, accounts or online ordering. Embedded map services may process requests under their own privacy terms. Add a pharmacy-specific policy before publishing.</p>
+        <p id="terms"><strong>Terms &amp; conditions (demo).</strong> Product listings and stock indicators are illustrative only; confirm availability directly with the pharmacy. This site does not provide medical advice or online sales. Add pharmacy-specific terms before publishing.</p>
+      </div>
+    </footer>
+  </body>
+</html>
