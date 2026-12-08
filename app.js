@@ -133,8 +133,8 @@ const hindiTranslations = {
   "Neighbourhood care,": "पड़ोस में देखभाल,",
   "with a personal touch.": "अपनापन के साथ।",
   "YOUR LOCAL HEALTH & WELLNESS STOP": "आपकी स्थानीय स्वास्थ्य एवं वेलनेस दुकान",
-  "DEMO PORTRAIT": "डेमो चित्र",
-  "Illustration · not Riya’s actual photo": "चित्र · रिया की असली तस्वीर नहीं",
+  "DEMO PROFILE PHOTO": "डेमो प्रोफ़ाइल फ़ोटो",
+  "Verify details before publishing": "प्रकाशित करने से पहले विवरण जाँचें",
   "HERE TO HELP": "मदद के लिए हमेशा तैयार",
   "Meet your": "मिलिए अपने",
   "pharmacist.": "फ़ार्मासिस्ट से।",
@@ -314,6 +314,9 @@ function setLanguage(language) {
   document.querySelector(".map-card iframe").title = isHindi
     ? "गोमती नगर, लखनऊ में डेमो लोकेशन का नक्शा"
     : "Map showing the demo location in Gomti Nagar, Lucknow";
+  document.querySelector(".pharmacist-portrait img").alt = isHindi
+    ? "डेमो फ़ार्मासिस्ट प्रोफ़ाइल के लिए दिया गया फ़ोटो"
+    : "Photo provided for the demo pharmacist profile";
   document.querySelector(".brand").setAttribute("aria-label", isHindi ? "एवरग्रीन फ़ार्मेसी का होम पेज" : "Evergreen Pharmacy home");
   document.title = isHindi
     ? "एवरग्रीन फ़ार्मेसी | आपकी पड़ोस की फ़ार्मेसी"
