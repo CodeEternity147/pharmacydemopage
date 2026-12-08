@@ -161,6 +161,10 @@ const hindiTranslations = {
   "VALIDITY / DOCUMENT": "वैधता / दस्तावेज़",
   "Details and document pending": "जानकारी और दस्तावेज़ देना बाकी है",
   "Demo content only. No licence number, certificate, government approval or regulatory status is represented here.": "यह केवल डेमो सामग्री है। यहाँ कोई लाइसेंस नंबर, प्रमाणपत्र, सरकारी अनुमोदन या नियामक स्थिति दर्शाई नहीं गई है।",
+  "DEMO RECORD PREVIEW": "डेमो रिकॉर्ड पूर्वावलोकन",
+  "Not an official licence or government document": "आधिकारिक लाइसेंस या सरकारी दस्तावेज़ नहीं",
+  "PHARMACIST RECORD PREVIEW": "फ़ार्मासिस्ट रिकॉर्ड पूर्वावलोकन",
+  "Not an actual registration certificate": "वास्तविक पंजीकरण प्रमाणपत्र नहीं",
   "HERE’S WHAT YOU’LL FIND": "यहाँ आपको मिलेगा",
   "Everyday essentials,": "रोज़मर्रा की ज़रूरतें,",
   "close at hand.": "अब आपके पास।",
@@ -317,6 +321,12 @@ function setLanguage(language) {
   document.querySelector(".pharmacist-portrait img").alt = isHindi
     ? "डेमो फ़ार्मासिस्ट प्रोफ़ाइल के लिए दिया गया फ़ोटो"
     : "Photo provided for the demo pharmacist profile";
+  document.querySelector(".licence-record-preview img").alt = isHindi
+    ? "गैर-आधिकारिक डेमो दवा लाइसेंस रिकॉर्ड का नमूना; वैध लाइसेंस नहीं"
+    : "Nonofficial demo drug licence record preview; not a valid licence";
+  document.querySelector(".pharmacist-record-preview img").alt = isHindi
+    ? "गैर-आधिकारिक डेमो फ़ार्मासिस्ट रिकॉर्ड का नमूना; पंजीकरण प्रमाणपत्र नहीं"
+    : "Nonofficial demo pharmacist record preview, not a registration certificate";
   document.querySelector(".brand").setAttribute("aria-label", isHindi ? "एवरग्रीन फ़ार्मेसी का होम पेज" : "Evergreen Pharmacy home");
   document.title = isHindi
     ? "एवरग्रीन फ़ार्मेसी | आपकी पड़ोस की फ़ार्मेसी"
