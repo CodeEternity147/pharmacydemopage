@@ -202,17 +202,18 @@ h1 em, h2 em { color: var(--lime); font-style: normal; }
 .product-art { position: relative; height: 123px; display: grid; place-items: center; overflow: hidden; background: #edf3e9; }
 .product-art::before, .product-art::after { position: absolute; content: ""; border: 1px solid rgba(70,115,79,.14); border-radius: 50%; }
 .product-art::before { width: 115px; height: 115px; }.product-art::after { width: 82px; height: 82px; }
-.product-symbol { z-index: 1; color: #5d8862; font-family: var(--font-display); font-size: 34px; font-weight: 700; }
+.product-icon-library { position: absolute; width: 0; height: 0; overflow: hidden; }
+.product-illustration { position: relative; z-index: 1; width: calc(100% - 24px); max-width: 134px; height: 108px; filter: drop-shadow(0 6px 5px rgba(29,67,44,.12)); }
 .product-type { position: absolute; z-index: 2; top: 11px; left: 11px; padding: 5px 7px; border-radius: 2px; color: #57765d; background: rgba(255,255,255,.78); font-size: 8px; font-weight: 700; letter-spacing: .06em; }
-.art-syrup { background: #f3efe3; }.art-syrup .product-symbol { color: #b1844c; }.art-syrup::before,.art-syrup::after { border-color: rgba(167,128,63,.15); }
-.art-firstaid { background: #f5eeea; }.art-firstaid .product-symbol { color: #b26d5a; }.art-firstaid::before,.art-firstaid::after { border-color: rgba(159,92,72,.14); }
-.art-health { background: #eaf1f2; }.art-health .product-symbol { color: #5f8990; }.art-health::before,.art-health::after { border-color: rgba(68,122,128,.15); }
-.art-vitamin { background: #f2f1e3; }.art-vitamin .product-symbol { color: #9b985c; }.art-vitamin::before,.art-vitamin::after { border-color: rgba(130,132,73,.15); }
-.art-supplies { background: #efedf2; }.art-supplies .product-symbol { color: #857890; }.art-supplies::before,.art-supplies::after { border-color: rgba(104,87,120,.15); }
-.art-sanitiser { background: #e9f1eb; }.art-sanitiser .product-symbol { color: #5b8b6a; }
-.art-antacid { background: #f4eee8; }.art-antacid .product-symbol { color: #b77c55; }.art-antacid::before,.art-antacid::after { border-color: rgba(168,106,65,.14); }
-.art-injection { background: #e9eff1; }.art-injection .product-symbol { color: #668995; }.art-injection::before,.art-injection::after { border-color: rgba(77,119,132,.15); }
-.art-other { background: #f0eee4; }.art-other .product-symbol { color: #9c8b56; }.art-other::before,.art-other::after { border-color: rgba(140,126,69,.15); }
+.art-syrup { background: #f3efe3; }.art-syrup::before,.art-syrup::after { border-color: rgba(167,128,63,.15); }
+.art-firstaid { background: #f5eeea; }.art-firstaid::before,.art-firstaid::after { border-color: rgba(159,92,72,.14); }
+.art-health { background: #eaf1f2; }.art-health::before,.art-health::after { border-color: rgba(68,122,128,.15); }
+.art-vitamin { background: #f2f1e3; }.art-vitamin::before,.art-vitamin::after { border-color: rgba(130,132,73,.15); }
+.art-supplies { background: #efedf2; }.art-supplies::before,.art-supplies::after { border-color: rgba(104,87,120,.15); }
+.art-sanitiser { background: #e9f1eb; }
+.art-antacid { background: #f4eee8; }.art-antacid::before,.art-antacid::after { border-color: rgba(168,106,65,.14); }
+.art-injection { background: #e9eff1; }.art-injection::before,.art-injection::after { border-color: rgba(77,119,132,.15); }
+.art-other { background: #f0eee4; }.art-other::before,.art-other::after { border-color: rgba(140,126,69,.15); }
 .product-info { padding: 12px 12px 11px; }
 .product-brand { color: #849087; font-size: 9px; font-weight: 700; letter-spacing: .07em; }.product-brand span { margin-left: 4px; color: #739276; font-size: 8px; }
 .product-info h3 { margin: 7px 0 4px; color: #31483b; font-family: var(--font-display); font-size: 13px; font-weight: 700; letter-spacing: -.02em; }
@@ -304,7 +305,7 @@ h1 em, h2 em { color: var(--lime); font-style: normal; }
   .stock-section { padding: 65px 0; }.stock-heading { display: block; }.stock-heading > p { max-width: 420px; margin-top: 13px; font-size: 12px; }.stock-toolbar { margin-top: 22px; padding: 12px; }
   .category-list { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }.category-chip { flex: 0 0 auto; padding: 8px 10px; font-size: 10px; }
   .stock-meta { flex-wrap: wrap; gap: 8px; font-size: 9px; }.stock-meta > span:last-child { text-align: right; }
-  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }.product-art { height: 105px; }.product-info { padding: 11px 10px; }.product-brand { font-size: 8px; }.product-brand span { font-size: 7px; }.product-info h3 { font-size: 12px; }.product-info p { font-size: 9px; }.product-price span { font-size: 9px; }.product-price strong { font-size: 15px; }.product-bottom { gap: 3px; }.stock-status { gap: 4px; font-size: 9px; }.product-tag { font-size: 8px; }.stock-disclaimer { font-size: 9px; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }.product-art { height: 105px; }.product-illustration { max-width: 116px; height: 90px; }.product-info { padding: 11px 10px; }.product-brand { font-size: 8px; }.product-brand span { font-size: 7px; }.product-info h3 { font-size: 12px; }.product-info p { font-size: 9px; }.product-price span { font-size: 9px; }.product-price strong { font-size: 15px; }.product-bottom { gap: 3px; }.stock-status { gap: 4px; font-size: 9px; }.product-tag { font-size: 8px; }.stock-disclaimer { font-size: 9px; }
   .visit-section { padding: 65px 0; }.visit-grid { grid-template-columns: 1fr; gap: 29px; }.visit-copy h2 { font-size: 43px; }.visit-copy > p { max-width: 420px; }.map-card { height: 290px; }
   .business-grid { grid-template-columns: 1fr 1fr; row-gap: 20px; }.business-grid > div { padding-left: 9px; }.business-grid small { font-size: 8px; }.business-grid strong { font-size: 10px; }
   .footer-main { grid-template-columns: 1fr 1fr; gap: 27px 20px; padding-top: 31px; }.footer-brand-col { grid-column: 1 / -1; }.footer-brand-col > p { max-width: 265px; }.footer-col h3 { font-size: 11px; }.footer-col p, .footer-col a { font-size: 9px; }
