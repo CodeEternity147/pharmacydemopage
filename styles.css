@@ -128,20 +128,8 @@ h1 em, h2 em { color: var(--lime); font-style: normal; }
 .underlined-link span { font-size: 16px; }
 .about-visual { position: relative; padding: 10px 28px 30px 0; }
 .about-photo { position: relative; height: 295px; overflow: hidden; border-radius: 7px; background: #d6e5d7; }
-.about-photo::before { position: absolute; width: 200px; height: 200px; top: -92px; left: 153px; content: ""; border: 1px solid rgba(47,97,68,.2); border-radius: 50%; box-shadow: 0 0 0 27px rgba(255,255,255,.11), 0 0 0 54px rgba(255,255,255,.09); }
-.photo-wall-sign { position: absolute; top: 35px; left: 45px; display: flex; align-items: center; gap: 7px; color: #52775b; font-size: 12px; font-weight: 800; letter-spacing: .1em; }
-.mini-cross { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 7px; color: white; background: #578768; font-size: 20px; }
-.photo-wall-sign small { font-size: 8px; letter-spacing: .14em; }
-.shelf { position: absolute; z-index: 1; display: flex; align-items: end; gap: 10px; height: 59px; padding: 0 10px 7px; border-bottom: 8px solid #aebfa8; background: #c6d9c6; }
-.shelf-back { top: 98px; left: 32px; width: 212px; }.shelf-front { top: 184px; left: 64px; width: 246px; }
-.shelf i { width: 25px; height: 41px; display: block; border-radius: 6px 6px 3px 3px; background: #e3c78c; box-shadow: inset 0 -13px #f4f0e2; }
-.shelf i:nth-child(2n) { height: 33px; background: #769c7c; box-shadow: inset 0 -11px #d7e3cf; }
-.shelf i:nth-child(3n) { height: 46px; background: #c98e74; box-shadow: inset 0 -14px #f0dfc8; }
-.shelf-front i { width: 32px; }
-.counter-front { position: absolute; z-index: 2; right: 0; bottom: -34px; left: 0; height: 88px; border-top: 9px solid #f4f5e9; background: #a7bb9e; transform: skewY(-2deg); }
-.photo-plant { position: absolute; z-index: 3; right: 46px; bottom: 33px; width: 46px; height: 54px; border-radius: 0 0 12px 12px; background: #d8b27f; }
-.photo-plant span { position: absolute; bottom: 37px; left: 15px; width: 18px; height: 31px; border-radius: 100% 0 100% 0; background: #578568; transform: rotate(-18deg); transform-origin: bottom; }
-.photo-plant span:nth-child(2) { left: 23px; transform: rotate(20deg); }.photo-plant span:nth-child(3) { left: 4px; height: 23px; transform: rotate(-53deg); }
+.about-photo img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 38%; }
+.about-image-badge { position: absolute; z-index: 1; top: 14px; left: 14px; padding: 6px 8px; border-radius: 3px; color: #fff; background: rgba(23,63,52,.86); font-size: 9px; font-weight: 700; letter-spacing: .08em; }
 .experience-note { position: absolute; z-index: 4; right: 0; bottom: 0; display: flex; flex-direction: column; gap: 8px; width: 156px; padding: 17px 18px; border-radius: 5px; color: white; background: var(--forest); box-shadow: 0 8px 20px rgba(18,61,50,.14); }
 .experience-note strong { font-family: var(--font-display); font-size: 15px; line-height: 1.35; }.experience-note span { color: #c5d5cb; font-size: 10px; line-height: 1.5; }
 .about-caption { position: absolute; bottom: 6px; left: 0; display: flex; align-items: center; gap: 7px; color: #73817a; font-size: 9px; font-weight: 700; letter-spacing: .08em; }
@@ -204,6 +192,7 @@ h1 em, h2 em { color: var(--lime); font-style: normal; }
 .product-art::before { width: 115px; height: 115px; }.product-art::after { width: 82px; height: 82px; }
 .product-icon-library { position: absolute; width: 0; height: 0; overflow: hidden; }
 .product-illustration { position: relative; z-index: 1; width: calc(100% - 24px); max-width: 134px; height: 108px; filter: drop-shadow(0 6px 5px rgba(29,67,44,.12)); }
+.product-photo { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 50%; }
 .product-type { position: absolute; z-index: 2; top: 11px; left: 11px; padding: 5px 7px; border-radius: 2px; color: #57765d; background: rgba(255,255,255,.78); font-size: 8px; font-weight: 700; letter-spacing: .06em; }
 .art-syrup { background: #f3efe3; }.art-syrup::before,.art-syrup::after { border-color: rgba(167,128,63,.15); }
 .art-firstaid { background: #f5eeea; }.art-firstaid::before,.art-firstaid::after { border-color: rgba(159,92,72,.14); }

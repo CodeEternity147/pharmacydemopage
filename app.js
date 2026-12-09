@@ -125,6 +125,7 @@ const hindiTranslations = {
   "good people.": "अच्छे लोगों से।",
   "At Evergreen Pharmacy, we believe looking after your health should feel simple and personal. Our neighbourhood team is here to help you find everyday essentials and point you towards trusted advice.": "एवरग्रीन फ़ार्मेसी में हमारा मानना है कि सेहत का ख्याल रखना आसान और व्यक्तिगत होना चाहिए। हमारी स्थानीय टीम रोज़मर्रा की ज़रूरतों में मदद और सही सलाह पाने में आपका साथ देती है।",
   "Drop in, say hello, and let us help you feel your best.": "आइए, मिलिए और बेहतर महसूस करने में हमारी मदद लीजिए।",
+  "DEMO IMAGE": "डेमो चित्र",
   "Come say hello": "आइए, मिलते हैं",
   "EVERGREEN": "एवरग्रीन",
   "PHARMACY": "फ़ार्मेसी",
@@ -301,6 +302,10 @@ function setLanguage(language) {
   });
 
   const isHindi = language === "hi";
+  document.querySelectorAll(".product-photo").forEach((image) => {
+    const productName = image.closest(".product-card").querySelector("h3").textContent;
+    image.alt = isHindi ? `डेमो उत्पाद की फ़ोटो: ${productName}` : `Demo product photo: ${productName}`;
+  });
   languageToggle.textContent = isHindi ? "English" : "हिंदी";
   languageToggle.setAttribute("aria-label", isHindi ? "Switch language to English" : "Switch language to Hindi");
   languageToggle.setAttribute("aria-pressed", String(isHindi));
@@ -319,6 +324,9 @@ function setLanguage(language) {
   document.querySelector(".map-card iframe").title = isHindi
     ? "गोमती नगर, लखनऊ में डेमो लोकेशन का नक्शा"
     : "Map showing the demo location in Gomti Nagar, Lucknow";
+  document.querySelector(".about-photo img").alt = isHindi
+    ? "फ़ार्मेसी के अंदरूनी हिस्से का उदाहरणात्मक डेमो चित्र; यह सत्यापित स्टोर लोकेशन नहीं है"
+    : "Illustrative demo image of a pharmacy interior, not a verified store location";
   document.querySelector(".pharmacist-portrait img").alt = isHindi
     ? "डेमो फ़ार्मासिस्ट प्रोफ़ाइल के लिए दिया गया फ़ोटो"
     : "Photo provided for the demo pharmacist profile";
